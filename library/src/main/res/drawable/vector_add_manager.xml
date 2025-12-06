@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/dp_220"
+    android:height="@dimen/dp_200"
+    android:viewportWidth="44"
+    android:viewportHeight="40">
+
+    <path
+        android:fillColor="?attr/main_top_menu_color"
+        android:pathData="M2,24.071H20.433"
+        android:strokeWidth="4"
+        android:strokeColor="?attr/main_top_menu_color"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="?attr/main_top_menu_color"
+        android:pathData="M2,35.106H20.433"
+        android:strokeWidth="4"
+        android:strokeColor="?attr/main_top_menu_color"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="?attr/main_top_menu_color"
+        android:pathData="M2,13.036H38.866"
+        android:strokeWidth="4"
+        android:strokeColor="?attr/main_top_menu_color"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="?attr/main_top_menu_color"
+        android:pathData="M2,2H38.866"
+        android:strokeWidth="4"
+        android:strokeColor="?attr/main_top_menu_color"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="?attr/main_top_menu_color"
+        android:pathData="M27.069,30.349H42"
+        android:strokeWidth="4"
+        android:strokeColor="?attr/main_top_menu_color"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="?attr/main_top_menu_color"
+        android:pathData="M34.811,22.698V38"
+        android:strokeWidth="4"
+        android:strokeColor="?attr/main_top_menu_color"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="round" />
+
+</vector>

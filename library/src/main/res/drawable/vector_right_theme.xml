@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/dp_14"
+    android:height="@dimen/dp_24"
+    android:viewportWidth="14"
+    android:viewportHeight="24">
+  <path
+      android:pathData="M2,2L12,12L2,22"
+      android:strokeLineJoin="round"
+      android:strokeWidth="4"
+      android:fillColor="@color/transparent"
+      android:strokeColor="?attr/playlist_btn_right_color"
+      android:strokeLineCap="round"/>
+</vector>

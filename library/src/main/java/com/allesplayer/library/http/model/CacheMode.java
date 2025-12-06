@@ -1,0 +1,38 @@
+package com.allesplayer.library.http.model;
+
+/**
+ *    数据缓存模式
+ */
+public enum CacheMode {
+
+    /**
+     * 默认（按照 Http 协议来缓存，目前 OkHttp 只支持 Get 请求缓存，不支持 Post 请求缓存）
+     */
+    DEFAULT,
+
+    /**
+     * 不使用缓存（禁用 Http 协议缓存）
+     */
+    NO_CACHE,
+
+    /**
+     * 只使用缓存
+     *
+     * 已有缓存的情况下：读取缓存 -> 回调成功
+     * 没有缓存的情况下：请求网络 -> 写入缓存 -> 回调成功
+     */
+    USE_CACHE_ONLY,
+
+    /**
+     * 优先使用缓存
+     *
+     * 已有缓存的情况下：读取缓存 —> 回调成功 —> 请求网络 —> 刷新缓存
+     * 没有缓存的情况下：请求网络 -> 写入缓存 -> 回调成功
+     */
+    USE_CACHE_FIRST,
+
+    /**
+     * 只在网络请求失败才去读缓存
+     */
+    USE_CACHE_AFTER_FAILURE
+}

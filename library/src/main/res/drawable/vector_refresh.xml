@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/dp_32"
+    android:height="@dimen/dp_32"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+
+    <path
+        android:fillColor="@color/transparent"
+        android:pathData="M0,0h1024v1024H0z" />
+
+    <path
+        android:fillColor="?attr/playlist_top_menu_color"
+        android:pathData="M874.8,426.8h-213.3a21.3,21.3 0,0 1,-21.3 -21.3v-12.4a20.9,20.9 0,0 1,6.4 -15.4l75.9,-75.9a295.7,295.7 0,0 0,-210.3 -88.3,298.7 298.7,0 1,0 298.7,318.7 21.3,21.3 0,0 1,21.3 -20.1h42.7a22.2,22.2 0,0 1,15.4 6.8,21.3 21.3,0 0,1 5.5,15.8 384,384 0,1 1,-111.8 -294l63.6,-63.6a20.9,20.9 0,0 1,14.9 -6.4h12.4a21.3,21.3 0,0 1,21.3 21.3v213.3a21.3,21.3 0,0 1,-21.3 21.3z" />
+
+</vector>

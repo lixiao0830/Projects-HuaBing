@@ -1,0 +1,111 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "2:1422555355094672770",
+      "lastPropertyId": "11:6626156258954604626",
+      "name": "AdvertDataEntity",
+      "properties": [
+        {
+          "id": "1:5151731447428029130",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:8867016301041787363",
+          "name": "kaiPingNum",
+          "type": 5
+        },
+        {
+          "id": "3:5267999286481907358",
+          "name": "yuanShengNum",
+          "type": 5
+        },
+        {
+          "id": "4:8751430335189612591",
+          "name": "chaPingNum",
+          "type": 5
+        },
+        {
+          "id": "5:6077785447605981088",
+          "name": "jiLiNum",
+          "type": 5
+        },
+        {
+          "id": "6:2075325078263183031",
+          "name": "hengFuNum",
+          "type": 5
+        },
+        {
+          "id": "7:3190892004816796851",
+          "name": "kaiPingEcpm",
+          "type": 8
+        },
+        {
+          "id": "8:6104971606423352873",
+          "name": "yuanShengEcpm",
+          "type": 8
+        },
+        {
+          "id": "9:1829218094335703831",
+          "name": "chaPingEcpm",
+          "type": 8
+        },
+        {
+          "id": "10:4854433266865125292",
+          "name": "jiLiEcpm",
+          "type": 8
+        },
+        {
+          "id": "11:6626156258954604626",
+          "name": "hengFuEcpm",
+          "type": 8
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:7742127155857771047",
+      "lastPropertyId": "3:6776126646821448058",
+      "name": "FailedRecordEntity",
+      "properties": [
+        {
+          "id": "1:1544336984286103295",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:2812192340806382862",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:6776126646821448058",
+          "name": "time",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "3:7742127155857771047",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [
+    1913670180621341483
+  ],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [
+    6173549111872778324,
+    1216549908602311870
+  ],
+  "retiredRelationUids": [],
+  "version": 1
+}

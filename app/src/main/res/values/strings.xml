@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">恒屹画笔</string>
+    <string name="common_loading">Loading&#8230;</string>
+    <string name="not_network_hint">There is currently no network connection, please check the network settings</string>
+    <string name="no_more_data_hint">There is no more data</string>
+    <string name="cancel">cancel</string>
+    <string name="confirm">confirm</string>
+    <string name="http_unknown_error">Request error, unknown error</string>
+    <string name="http_token_error">The login is invalid, please log in again</string>
+    <string name="http_data_explain_error">The data parsing is abnormal, please wait</string>
+    <string name="http_server_out_time">The server request timed out, please try again later</string>
+    <string name="http_network_error">The request failed, please check the network settings</string>
+    <string name="http_response_error">The server response is abnormal, please try again later</string>
+    <string name="http_server_error">The server connection is abnormal, please try again later</string>
+    <string name="http_request_cancel">The request was interrupted, please try again</string>
+    <string name="common_permission_alert">Authorization Reminders</string>
+    <string name="common_permission_goto">Go to Authorization</string>
+    <string name="common_permission_fail_1">If the authorization fails, grant the permission correctly</string>
+    <string name="common_permission_fail_2">Failed to obtain permissions, grant permissions manually</string>
+    <string name="common_permission_fail_3">Failed to get permissions, please grant %s manually</string>
+    <string name="common_permission_fail_4">No background location permission has been granted, please select "Always Allow"</string>
+    <string name="common_permission_storage">Storage permissions</string>
+    <string name="common_permission_camera">Camera permissions</string>
+    <string name="common_permission_microphone">Microphone permissions</string>
+    <string name="common_permission_location">Location permissions</string>
+    <string name="common_permission_location_background">Background location permissions</string>
+    <string name="common_permission_phone">Phone permissions</string>
+    <string name="common_permission_contacts">Contacts permissions</string>
+    <string name="common_permission_calendar">Calendar permissions</string>
+    <string name="common_permission_call_log">Call log permissions</string>
+    <string name="common_permission_sensors">Sensor permissions</string>
+    <string name="common_permission_activity_recognition">Fitness exercise permissions</string>
+    <string name="common_permission_sms">SMS permissions</string>
+    <string name="common_permission_install">Install app permissions</string>
+    <string name="common_permission_notification">Notification bar permissions</string>
+    <string name="common_permission_window">Floating window permissions</string>
+    <string name="common_permission_setting">System set permissions</string>
+    <string name="copied">Copied</string>
+    <string name="copy_failed">Copy Failed</string>
+    <string name="save">保存</string>
+    <string name="clear">清除</string>
+    <string name="share">分享</string>
+    <string name="open_file">打开文件</string>
+    <string name="change_background_color">更改背景色</string>
+    <string name="print">打印</string>
+    <string name="settings">设置</string>
+
+
+</resources>
